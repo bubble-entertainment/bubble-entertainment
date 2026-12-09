@@ -1,28 +1,19 @@
-# Bubble Entertainment
+# 🔌 Plugin Harbor — tools for small businesses
 
-![Bubble Entertainment](bubble-logo.jpg)
+A harbor of tools for small businesses. Try them free, right now — play with them, get a vibe off them, and see what they do for you.
 
-**Live shows, films and music. Real artists, real stages — from the room to the digital world.**
+- 🌊 **Harbor Waves** — free forever
+- 🪪 **Business Cards**
+- 🔳 **QR Business Cards**
+- 🔗 **Link-in-Bio**
+- 📊 **Polls & Surveys**
 
-Bubble Entertainment is the umbrella. Everything below is its own room under that same roof. Walk into any one of them, and you're still home — one family, lots of doors.
+A free school teaches you how to use them, step by step.
 
-Our businesses sponsor each other. Every room in this house backs the others, so a visit to one is a visit to all of them.
+- 🛠️ [Visit Plugin Harbor](https://deft-hummingbird-6c7cb1.netlify.app/)
+- ▶️ [Watch the Harbor in action](https://youtu.be/7y8kPxC3SRw)
 
 ---
-
-## 🎤 Throwback Live — live shows, filmed live
-
-Real artists on real stages, one live clip at a time.
-
-- ▶️ [Busta Rhymes at Summer Jam 2016](https://www.youtube.com/shorts/aiWotkwDI7g)
-- 🎶 [The full Summer Jam 2016 playlist](https://www.youtube.com/playlist?list=PLeL-zwGWE_6o)
-
-## 🔌 Plugin Harbor — tools that do the work
-
-A shop full of plugins and helpers for small businesses, with a free school that teaches you how to use them.
-
-- ▶️ [Watch the Harbor in action](https://youtu.be/7y8kPxC3SRw)
-- 🛠️ [Visit Plugin Harbor](https://deft-hummingbird-6c7cb1.netlify.app/)
 
 ## 🍳 Cook Agent — dinner, from everywhere
 
@@ -48,18 +39,37 @@ Movies in the making, and the stories behind them.
 
 New music and new instrumentals, made by our artists and producers. Fresh tracks, live shows, and a shot at the stage.
 
-## 🌍 World in a Bubble — our world
-
-A place to gather, watch, play and build — community, games, live shows, films and more, all in one world.
-
-- 🚀 [Walk the spaces on Oncyber](https://oncyber.io/@bubbleinc)
-- 🫧 [Bubbleinc on Zora](https://zora.co/@bubbleinc)
-
 ## 🍿 Bubble Movie Hub — free movies to watch
 
 Movies that are free to watch, all in one place.
 
 - 🎥 [Bubble Movie Hub](https://exquisite-narwhal-a5f315.netlify.app/)
+
+## 🎤 Throwback Live — live shows, filmed live
+
+Real artists on real stages, one live clip at a time.
+
+- ▶️ [Busta Rhymes at Summer Jam 2016](https://www.youtube.com/shorts/aiWotkwDI7g)
+- 🎶 [The full Summer Jam 2016 playlist](https://www.youtube.com/playlist?list=PLeL-zwGWE_6o)
+
+---
+
+## 🫧 Bubble Entertainment — the family underneath
+
+![Bubble Entertainment](bubble-logo.jpg)
+
+**Live shows, films and music. Real artists, real stages — from the room to the digital world.**
+
+Bubble Entertainment is the umbrella. Everything above is its own room under that same roof. Walk into any one of them, and you're still home — one family, lots of doors.
+
+Our businesses sponsor each other. Every room in this house backs the others, so a visit to one is a visit to all of them.
+
+### 🌍 World in a Bubble — our world
+
+A place to gather, watch, play and build — community, games, live shows, films and more, all in one world.
+
+- 🚀 [Walk the spaces on Oncyber](https://oncyber.io/@bubbleinc)
+- 🫧 [Bubbleinc on Zora](https://zora.co/@bubbleinc)
 
 ## 👋 Follow
 
